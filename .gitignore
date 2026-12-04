@@ -54,3 +54,13 @@ node_modules/
 *.pid
 data/*.pid
 startup-tycoon/
+
+# Local research runs and release/check output (regenerated, too large to track)
+output/
+data/research/learning_code_context/
+data/research/model_learning/
+data/research/nba_participation/
+data/research/nba_spread/
+data/research/nba_totals_staged/
+data/research/nfl_game_sources/
+data/research/prop_challenger/

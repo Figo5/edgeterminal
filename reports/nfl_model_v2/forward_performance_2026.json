@@ -7,7 +7,7 @@
         "n_decisions": 102,
         "passes": 0,
         "pushes": 2,
-        "unavailable": 0,
+        "unavailable": 14,
         "win_rate": 0.5392156862745098,
         "win_rate_ci95": [
           0.44118,
@@ -17,11 +17,11 @@
       },
       "brier": {
         "bootstrap_ci95": [
-          0.17884,
-          0.23723
+          0.18278,
+          0.23519
         ],
-        "n": 103,
-        "value": 0.20579270240341907
+        "n": 117,
+        "value": 0.20830127147078392
       },
       "edge_buckets": {
         "spread": {
@@ -453,29 +453,29 @@
           }
         }
       },
-      "games_graded": 104,
+      "games_graded": 118,
       "margin_mae": {
         "bootstrap_ci95": [
-          7.59491,
-          10.22402
+          7.90248,
+          10.58423
         ],
-        "n": 104,
-        "value": 8.927891415349357
+        "n": 118,
+        "value": 9.181369988533998
       },
       "total_mae": {
         "bootstrap_ci95": [
-          9.68248,
-          12.49955
+          9.47302,
+          12.17194
         ],
-        "n": 104,
-        "value": 11.048999801440047
+        "n": 118,
+        "value": 10.790961531286007
       },
       "totals_record": {
         "losses": 53,
         "n_decisions": 104,
         "passes": 0,
         "pushes": 0,
-        "unavailable": 0,
+        "unavailable": 14,
         "win_rate": 0.49038461538461536,
         "win_rate_ci95": [
           0.39423,
@@ -517,6 +517,53 @@
         }
       },
       "weeks": {
+        "10": {
+          "ats_record": {
+            "losses": 0,
+            "n_decisions": 0,
+            "passes": 0,
+            "pushes": 0,
+            "unavailable": 14,
+            "win_rate": null,
+            "win_rate_ci95": null,
+            "wins": 0
+          },
+          "brier": {
+            "bootstrap_ci95": [
+              0.13983,
+              0.32041
+            ],
+            "n": 14,
+            "value": 0.22675717246639662
+          },
+          "games_graded": 14,
+          "margin_mae": {
+            "bootstrap_ci95": [
+              6.53046,
+              16.29428
+            ],
+            "n": 14,
+            "value": 11.064353675048466
+          },
+          "total_mae": {
+            "bootstrap_ci95": [
+              4.62132,
+              14.34854
+            ],
+            "n": 14,
+            "value": 8.874105810141714
+          },
+          "totals_record": {
+            "losses": 0,
+            "n_decisions": 0,
+            "passes": 0,
+            "pushes": 0,
+            "unavailable": 14,
+            "win_rate": null,
+            "win_rate_ci95": null,
+            "wins": 0
+          }
+        },
         "3": {
           "ats_record": {
             "losses": 10,
